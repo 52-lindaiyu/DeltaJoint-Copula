@@ -6,7 +6,7 @@ Feng Han and Shuhao Chen (equal contribution), Hao Zheng, Yiwen Huang, Chengyu M
 
 How much remaining life can a short battery trace support when its beginning-of-life (BOL) measurements are unavailable? This repository estimates four targets from 5–20 consecutive cycles and calibrates simultaneous prediction intervals for battery screening.
 
-[Method](#method) · [Main results](#main-results) · [Quickstart](#quickstart) · [Data](#data) · [Reproduce the experiments](#reproduce-the-experiments) · [Files and citation](#files-and-citation)
+[Method](#method) · [Main results](#main-results) · [Quickstart](#quickstart) · [Files and citation](#files-and-citation)
 
 [![DeltaJoint-Copula converts partial charge and discharge traces into four predictions and unit-weighted conformal intervals. A held-out cell illustrates how a low remaining-life bound triggers bench testing.](assets/framework.png)](assets/framework.png)
 
